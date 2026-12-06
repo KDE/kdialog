@@ -151,7 +151,7 @@
     <p xml:lang="sr-ijekavian">К‑дијалог омогућава приказивање дијалога из скрипти шкољке. Синтакса је у великој мјери надахнута наредбом dialog (која приказује дијалоге у текстуалном режиму).</p>
     <p xml:lang="sr-ijekavianlatin">K‑dijalog omogućava prikazivanje dijaloga iz skripti školjke. Sintaksa je u velikoj mjeri nadahnuta naredbom dialog (koja prikazuje dijaloge u tekstualnom režimu).</p>
     <p xml:lang="sv">Kdialog låter dig visa dialogrutor från skalskript. Syntaxen är i stor utsträckning inspirerad av kommandot "dialog" (som visar dialogrutor i textläge).</p>
-    <p xml:lang="tr">KDialog, kabuk betiklerinden iletişim kutuları görüntülemenize izin verir. Sözdizim, büyük ölçüde "dialog" komutundan (metin kipi iletişim kutuları gösterir) esinlenmiştir.</p>
+    <p xml:lang="tr">KDialog, kabuk betiklerinden iletişim kutuları görüntülemenize izin verir. Söz dizimi, büyük ölçüde “dialog” komutundan (metin kipi iletişim kutuları gösterir) esinlenmiştir.</p>
     <p xml:lang="uk">За допомогою KDialog можна відкривати діалогові вікна зі скриптів командної оболонки. Синтаксис команд є дуже схожим на синтаксис команд програми «dialog» (яка показу діалогові вікна у текстовому режимі).</p>
     <p xml:lang="zh-CN">KDialog 用于通过 Shell 脚本显示对话框。KDialog 的语法在很大程度上参考了 dialog 命令 (此命令用于显示文本模式的对话信息)。</p>
     <p xml:lang="zh-TW">kDialog 讓您能使用 Shell 指令稿顯示對話框。語法不少啟發自「dialog」（顯示文字模式的對話框）指令。</p>
