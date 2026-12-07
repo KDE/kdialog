@@ -3,297 +3,300 @@
 # Copyright (C) 2003, 2004, 2005 Free Software Foundation, Inc.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdialog\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2005-09-25 14:02+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: kdialog.cpp:253
 #, kde-format
 msgid "KDialog can be used to show nice dialog boxes from shell scripts"
 msgstr ""
-"KDialog dasturi yordamida turli hil muloqat oynalarni shel skriptlardan "
-"ishlatish mumkin"
+"KDialog qobiq skriptlaridan çiroyli muloqot oynalarini körsatiş uçun "
+"işlatilişi mumkin"
 
 #: kdialog.cpp:255
 #, kde-format
 msgid "(C) 2000, Nick Thompson"
-msgstr ""
+msgstr "(C) 2000, Nick Thompson"
 
 #: kdialog.cpp:256
 #, kde-format
 msgid "David Faure"
-msgstr ""
+msgstr "David Faure"
 
 #: kdialog.cpp:256
 #, kde-format
 msgid "Current maintainer"
-msgstr "Joriy taʼminlovchi"
+msgstr "Joriy taʼminotçi"
 
 #: kdialog.cpp:257
 #, kde-format
 msgid "Brad Hards"
-msgstr ""
+msgstr "Brad Hards"
 
 #: kdialog.cpp:258
 #, kde-format
 msgid "Nick Thompson"
-msgstr ""
+msgstr "Nick Thompson"
 
 #: kdialog.cpp:259
 #, kde-format
 msgid "Matthias Hölzer"
-msgstr ""
+msgstr "Matthias Hölzer"
 
 #: kdialog.cpp:260
 #, kde-format
 msgid "David Gümbel"
-msgstr ""
+msgstr "David Gümbel"
 
 #: kdialog.cpp:261
 #, kde-format
 msgid "Richard Moore"
-msgstr ""
+msgstr "Richard Moore"
 
 #: kdialog.cpp:262
 #, kde-format
 msgid "Dawit Alemayehu"
-msgstr ""
+msgstr "Dawit Alemayehu"
 
 #: kdialog.cpp:263
 #, kde-format
 msgid "Kai Uwe Broulik"
-msgstr ""
+msgstr "Kai Uwe Broulik"
 
 #: kdialog.cpp:270
 #, kde-format
 msgid "Question message box with yes/no buttons"
-msgstr "Xa/yoʻq tugmalar bilan savol muloqat oynasi"
+msgstr "Ha/Yöq tugmali savol xabar oynasi"
 
 #: kdialog.cpp:271
 #, kde-format
 msgid "Question message box with yes/no/cancel buttons"
-msgstr "Xa/yoʻq/bekor qilish tugmalar bilan savol muloqat oynasi"
+msgstr "Ha/Yöq/Bekor qiliş tugmali savol xabar oynasi"
 
 #: kdialog.cpp:272
 #, kde-format
 msgid "Warning message box with yes/no buttons"
-msgstr "Xa/yoʻq tugmalar bilan diqqat muloqat oynasi"
+msgstr "Ha/Yöq tugmali ogohlantiriş xabar oynasi"
 
 #: kdialog.cpp:273
 #, kde-format
 msgid "Warning message box with continue/cancel buttons"
-msgstr "Davom etish/bekor qilish tugmalar bilan diqqat muloqat oynasi"
+msgstr "Davom etiş/Bekor qiliş tugmali ogohlantiriş xabar oynasi"
 
 #: kdialog.cpp:274
 #, kde-format
 msgid "Warning message box with yes/no/cancel buttons"
-msgstr "Ha/yoʻq/bekor qilish tugmalar bilan diqqat muloqat oynasi"
+msgstr "Ha/Yöq/Bekor qiliş tugmali ogohlantiriş xabar oynasi"
 
 #: kdialog.cpp:276
 #, kde-format
 msgid "Use text as OK button label"
-msgstr ""
+msgstr "Matnni OK tugmasi yorliği sifatida işlatiş"
 
 #: kdialog.cpp:277
 #, kde-format
 msgid "Use text as Yes button label"
-msgstr ""
+msgstr "Matnni Ha tugmasi yorliği sifatida işlatiş"
 
 #: kdialog.cpp:278
 #, kde-format
 msgid "Use text as No button label"
-msgstr ""
+msgstr "Matnni Yöq tugmasi yorliği sifatida işlatiş"
 
 #: kdialog.cpp:279
 #, kde-format
 msgid "Use text as Cancel button label"
-msgstr ""
+msgstr "Matnni Bekor qiliş tugmasi yorliği sifatida işlatiş"
 
 #: kdialog.cpp:280
 #, kde-format
 msgid "Use text as Continue button label"
-msgstr ""
+msgstr "Matnni Davom etiş tugmasi yorliği sifatida işlatiş"
 
 #: kdialog.cpp:281
 #, kde-format
 msgid "'Sorry' message box"
-msgstr "'Uzr' muloqat oynasi"
+msgstr "'Keçirasiz' xabar oynasi"
 
 #: kdialog.cpp:282
 #, kde-format
 msgid "'Sorry' message box with expandable Details field"
-msgstr ""
+msgstr "Kengaytiriladigan Tafsilotlar maydoniga ega 'Keçirasiz' xabar oynasi"
 
 #: kdialog.cpp:283
 #, kde-format
 msgid "'Error' message box"
-msgstr "'Xato' muloqat oynasi"
+msgstr "'Xatolik' xabar oynasi"
 
 #: kdialog.cpp:284
 #, kde-format
 msgid "'Error' message box with expandable Details field"
-msgstr ""
+msgstr "Kengaytiriladigan Tafsilotlar maydoniga ega 'Xatolik' xabar oynasi"
 
 #: kdialog.cpp:285
 #, kde-format
 msgid "Message Box dialog"
-msgstr "Xabar muloqat oynasi"
+msgstr "Xabar oynasi muloqoti"
 
 #: kdialog.cpp:286
 #, kde-format
 msgid "Input Box dialog"
-msgstr "Kiritish muloqat oynasi"
+msgstr "Kiritiş oynasi muloqoti"
 
 #: kdialog.cpp:287
-#, fuzzy, kde-format
-#| msgid "Message Box dialog"
+#, kde-format
 msgid "Image Box dialog"
-msgstr "Xabar muloqat oynasi"
+msgstr "Tasvir oynasi muloqoti"
 
 #: kdialog.cpp:288
-#, fuzzy, kde-format
-#| msgid "Message Box dialog"
+#, kde-format
 msgid "Image Box Input dialog"
-msgstr "Xabar muloqat oynasi"
+msgstr "Tasvirli kiritiş oynasi muloqoti"
 
 #: kdialog.cpp:289
 #, kde-format
 msgid "Password dialog"
-msgstr "Maxfiy soʻz muloqat oynasi"
+msgstr "Parol muloqot oynasi"
 
 #: kdialog.cpp:290
-#, fuzzy, kde-format
-#| msgid "Password dialog"
+#, kde-format
 msgid "New Password dialog"
-msgstr "Maxfiy soʻz muloqat oynasi"
+msgstr "Yangi parol muloqot oynasi"
 
 #: kdialog.cpp:291
 #, kde-format
 msgid "Text Box dialog"
-msgstr "Matn muloqat oynasi"
+msgstr "Matn oynasi muloqoti"
 
 #: kdialog.cpp:292
 #, kde-format
 msgid "Text Input Box dialog"
-msgstr "Kiritish muloqat oynasi"
+msgstr "Matn kiritiş oynasi muloqoti"
 
 #: kdialog.cpp:293
 #, kde-format
 msgid "ComboBox dialog"
-msgstr ""
+msgstr "Oçiladigan röyxat muloqot oynasi"
 
 #: kdialog.cpp:294
 #, kde-format
 msgid "Menu dialog"
-msgstr ""
+msgstr "Menyu muloqot oynasi"
 
 #: kdialog.cpp:295
 #, kde-format
 msgid "Check List dialog"
-msgstr ""
+msgstr "Belgilanadigan röyxat muloqot oynasi"
 
 #: kdialog.cpp:296
 #, kde-format
 msgid "Radio List dialog"
-msgstr ""
+msgstr "Tanlanadigan röyxat muloqot oynasi"
 
 #: kdialog.cpp:297
 #, kde-format
 msgid "Passive Popup"
-msgstr ""
+msgstr "Passiv qalqib çiquvçi oyna"
 
 #: kdialog.cpp:298
 #, kde-format
 msgid "Popup icon"
-msgstr ""
+msgstr "Qalqib çiquvçi oyna nişonçasi"
 
 #: kdialog.cpp:299
-#, fuzzy, kde-format
-#| msgid "File dialog to open an existing file"
+#, kde-format
 msgid ""
 "File dialog to open an existing file (arguments [startDir] [name or mimetype "
 "filter])"
-msgstr "Faylni ochish uchun muloqat oynasi"
+msgstr ""
+"Mavjud faylni oçiş uçun fayl muloqot oynasi (argumentlar: [startDir] [nom "
+"yoki MIME turi filtri])"
 
 #: kdialog.cpp:300
-#, fuzzy, kde-format
-#| msgid "File dialog to save a file"
+#, kde-format
 msgid ""
 "File dialog to save a file (arguments [startDir] [name or mimetype filter])"
-msgstr "Faylni saqlash uchun muloqat oynasi"
+msgstr ""
+"Faylni saqlaş uçun fayl muloqot oynasi (argumentlar: [startDir] [nom yoki "
+"MIME turi filtri])"
 
 #: kdialog.cpp:301
-#, fuzzy, kde-format
-#| msgid "File dialog to select an existing directory"
+#, kde-format
 msgid "File dialog to select an existing directory (arguments [startDir])"
-msgstr "Jildni tanlash uchun muloqat oynasi"
+msgstr ""
+"Mavjud katalogni tanlaş uçun fayl muloqot oynasi (argumentlar: [startDir])"
 
 #: kdialog.cpp:302
-#, fuzzy, kde-format
-#| msgid "File dialog to open an existing file"
+#, kde-format
 msgid ""
 "File dialog to open an existing URL (arguments [startDir] [name or mimetype "
 "filter])"
-msgstr "Faylni ochish uchun muloqat oynasi"
+msgstr ""
+"Mavjud URL manzilini oçiş uçun fayl muloqot oynasi (argumentlar: [startDir] "
+"[nom yoki MIME turi filtri])"
 
 #: kdialog.cpp:303
-#, fuzzy, kde-format
-#| msgid "File dialog to save a file"
+#, kde-format
 msgid ""
 "File dialog to save a URL (arguments [startDir] [name or mimetype filter])"
-msgstr "Faylni saqlash uchun muloqat oynasi"
+msgstr ""
+"URL manzilini saqlaş uçun fayl muloqot oynasi (argumentlar: [startDir] [nom "
+"yoki MIME turi filtri])"
 
 #: kdialog.cpp:304
 #, kde-format
 msgid "Icon chooser dialog (arguments [group] [context])"
-msgstr ""
+msgstr "Nişonça tanlaş muloqot oynasi (argumentlar: [guruh] [kontekst])"
 
 #: kdialog.cpp:305 kdialog_progress_helper.cpp:40
 #, kde-format
 msgid "Progress bar dialog, returns a D-Bus reference for communication"
 msgstr ""
+"Jarayon indikatori muloqot oynasi, aloqa uçun D-Bus havolasini qaytaradi"
 
 #: kdialog.cpp:306
-#, fuzzy, kde-format
-#| msgid "File dialog to select an existing directory"
+#, kde-format
 msgid "Color dialog to select a color"
-msgstr "Jildni tanlash uchun muloqat oynasi"
+msgstr "Rang tanlaş uçun rang muloqot oynasi"
 
 #: kdialog.cpp:307
 #, kde-format
 msgid "Allow --getcolor to specify output format"
-msgstr ""
+msgstr "--getcolorʼga çiqiş formatini belgilaşga ruxsat beriş"
 
 #: kdialog.cpp:309 kdialog_progress_helper.cpp:41
 #, kde-format
 msgid "Dialog title"
-msgstr "Muloqat oynaning sarlavhasi"
+msgstr "Muloqot oynasi sarlavhasi"
 
 #: kdialog.cpp:310
 #, kde-format
 msgid "Default entry to use for combobox, menu, color, and calendar"
 msgstr ""
+"Oçiladigan röyxat, menyu, rang va taqvim uçun işlatiladigan standart qiymat"
 
 #: kdialog.cpp:311
 #, kde-format
@@ -301,6 +304,8 @@ msgid ""
 "Allows the --getopenurl and --getopenfilename options to return multiple "
 "files"
 msgstr ""
+"--getopenurl va --getopenfilename parametrlariga bir neçta faylni qaytarişga "
+"ruxsat beradi"
 
 #: kdialog.cpp:312
 #, kde-format
@@ -308,25 +313,30 @@ msgid ""
 "Return list items on separate lines (for checklist option and file open with "
 "--multiple)"
 msgstr ""
+"Röyxat elementlarini alohida satrlarda qaytariş (checklist parametri va --"
+"multiple bilan fayl oçiş uçun)"
 
 #: kdialog.cpp:313
 #, kde-format
 msgid "Outputs the winId of each dialog"
-msgstr ""
+msgstr "Har bir muloqot oynasining winId qiymatini çiqaradi"
 
 #: kdialog.cpp:314
 #, kde-format
 msgid ""
 "Config file and option name for saving the \"do-not-show/ask-again\" state"
 msgstr ""
+"\"qayta körsatilmasin/söralmasin\" holatini saqlaş uçun konfiguratsiya fayli "
+"va parametr nomi"
 
 #: kdialog.cpp:316
-#, fuzzy, kde-format
-#| msgid "File dialog to select an existing directory"
+#, kde-format
 msgid ""
 "Slider dialog box, returns selected value (arguments [text] [min] [max] "
 "[step])"
-msgstr "Jildni tanlash uchun muloqat oynasi"
+msgstr ""
+"Surgiç muloqot oynasi, tanlangan qiymatni qaytaradi (argumentlar: [matn] "
+"[min] [maks] [qadam])"
 
 #: kdialog.cpp:317
 #, kde-format
@@ -334,32 +344,34 @@ msgid ""
 "Date format for calendar result and/or default value (Qt-style); defaults to "
 "'ddd MMM d yyyy'"
 msgstr ""
+"Taqvim natijasi va/yoki standart qiymati uçun sana formati (Qt uslubida); "
+"standart qiymati 'ddd MMM d yyyy'"
 
 #: kdialog.cpp:318
-#, fuzzy, kde-format
-#| msgid "File dialog to select an existing directory"
+#, kde-format
 msgid "Calendar dialog box, returns selected date"
-msgstr "Jildni tanlash uchun muloqat oynasi"
+msgstr "Taqvim muloqot oynasi, tanlangan sanani qaytaradi"
 
 #: kdialog.cpp:321
 #, kde-format
 msgid "Makes the dialog transient for an X app specified by winid"
-msgstr ""
+msgstr "Muloqot oynasini winid bilan körsatilgan X ilovasiga boğlaydi"
 
 #: kdialog.cpp:322
 #, kde-format
 msgid "A synonym for --attach"
-msgstr ""
+msgstr "--attach uçun sinonim"
 
 #: kdialog.cpp:325
 #, kde-format
 msgid "Dialog geometry: [=][<width>{xX}<height>][{+-}<xoffset>{+-}<yoffset>]"
 msgstr ""
+"Muloqot oynasi geometriyasi: [=][<en>{xX}<böy>][{+-}<xsiljiş>{+-}<ysiljiş>]"
 
 #: kdialog.cpp:327 kdialog_progress_helper.cpp:42
 #, kde-format
 msgid "Arguments - depending on main option"
-msgstr "Argumentlar - asosiy parametrga bogʻliq"
+msgstr "Argumentlar — asosiy parametrga boğliq"
 
 #: kdialog.cpp:339
 #, kde-format
@@ -370,84 +382,76 @@ msgstr "KDialog"
 #, kde-format
 msgctxt "@action:button"
 msgid "&Yes"
-msgstr ""
+msgstr "&Ha"
 
 #: kdialog.cpp:366
 #, kde-format
 msgctxt "@action:button"
 msgid "&No"
-msgstr ""
+msgstr "&Yöq"
 
 #: kdialog.cpp:501
 #, kde-format
 msgid "Do not ask again"
-msgstr ""
+msgstr "Qayta söramaslik"
 
 #: kdialog.cpp:658
 #, kde-format
 msgid "Syntax: --combobox <text> item [item] ..."
-msgstr ""
+msgstr "Sintaksis: --combobox <matn> element [element] ..."
 
 #: kdialog.cpp:680
 #, kde-format
 msgid "Syntax: --menu text tag item [tag item] ..."
-msgstr ""
+msgstr "Sintaksis: --menu matn teg element [teg element] ..."
 
 #: kdialog.cpp:704
 #, kde-format
 msgid "Syntax: --checklist text tag item on/off [tag item on/off] ..."
 msgstr ""
+"Sintaksis: --checklist matn teg element on/off [teg element on/off] ..."
 
 #: kdialog.cpp:722
 #, kde-format
 msgid "Syntax: --radiolist text tag item on/off [tag item on/off] ..."
 msgstr ""
+"Sintaksis: --radiolist matn teg element on/off [teg element on/off] ..."
 
 #: kdialog.cpp:753
 #, kde-format
 msgctxt "@title:window"
 msgid "Open"
-msgstr ""
+msgstr "Oçiş"
 
 #: kdialog.cpp:805
 #, kde-format
 msgctxt "@title:window"
 msgid "Save As"
-msgstr ""
+msgstr "Boşqaça saqlaş"
 
 #: kdialog.cpp:839
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Directory"
-msgstr ""
+msgstr "Katalogni tanlaş"
 
 #: kdialog.cpp:952
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Color"
-msgstr ""
+msgstr "Rangni tanlaş"
 
 #: kdialog.cpp:1013
 #, kde-format
 msgid "Syntax: --slider <text> <min> <max> <step>"
-msgstr ""
+msgstr "Sintaksis: --slider <matn> <min> <maks> <qadam>"
 
 #: progressdialog.cpp:24
 #, kde-format
 msgid "Cancel"
-msgstr ""
+msgstr "Bekor qiliş"
 
 #: widgets.cpp:107 widgets.cpp:141 widgets.cpp:154
-#, fuzzy, kde-format
-#| msgid "kdialog: could not open file "
+#, kde-format
 msgid "kdialog: could not open file %1"
-msgstr "kdialog: faylni ochib boʻlmadi "
-
-#~ msgid "File dialog to open an existing URL"
-#~ msgstr "URL'ni ochish uchun muloqat oynasi"
-
-#~ msgid "File dialog to save a URL"
-#~ msgstr "URL'ni saqlash uchun muloqat oynasi"
-
-#~ msgid "Icon chooser dialog"
-#~ msgstr "Nishoncha tanlash uchun muloqat oynasi"
+msgstr "kdialog: %1 faylini oçib bölmadi"
