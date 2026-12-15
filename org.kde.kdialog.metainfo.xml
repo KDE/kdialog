@@ -84,7 +84,7 @@
   <summary xml:lang="ka">სკრიპტებიდან ფანჯრების ჩვენება</summary>
   <summary xml:lang="ko">셸 스크립트에서 대화 상자 표시</summary>
   <summary xml:lang="lt">Rodyti dialogo langelius iš apvalkalo scenarijų</summary>
-  <summary xml:lang="lv">Parāda dialoglogus no čaulas skriptiem</summary>
+  <summary xml:lang="lv">Parāda dialoglodziņus no čaulas skriptiem</summary>
   <summary xml:lang="nl">Dialoogvensters uit shell-scripts</summary>
   <summary xml:lang="nn">Vis dialogvindauge frå kommandolinjeskript</summary>
   <summary xml:lang="pl">Wyświetla okna dialogowe ze skryptów powłoki</summary>
@@ -138,7 +138,7 @@
     <p xml:lang="ka">KDialog საშუალებას გაძლევთ, გრაფიკული ფანჯრები გარსის სკრიპტებიდან გამოიძახოთ. სინტაქსი ძალიან წააგავს "dialog" ბრძანებისას (რომელიც იგივეს ტექსტურ რეჟიმში აკეთებს).</p>
     <p xml:lang="ko">KDialog를 사용하여 셸 스크립트에서 대화 상자를 표시할 수 있습니다. 텍스트 모드 대화 상자를 표시하는 "dialog" 명령의 문법에서 많은 영향을 받았습니다.</p>
     <p xml:lang="lt">KDialog jums leidžia rodyti dialogo langelius iš apvalkalo scenarijų. Sintaksė yra labai įkvėpta „dialog“ komandos (kuri rodo teksto veiksenos dialogus).</p>
-    <p xml:lang="lv">„KDialog“ ir paredzēts dialoglogu parādīšanai, izpildot čaulas skriptus. Sintakse ir ļoti tuva „dialog“ komandas sintaksei (kas parāda teksta režīma dialoglogus).</p>
+    <p xml:lang="lv">„KDialog“ ir paredzēts dialoglodziņu parādīšanai, izpildot čaulas skriptus. Sintakse ir ļoti tuva „dialog“ komandas sintaksei (kas parāda teksta režīma dialoglodziņus).</p>
     <p xml:lang="nl">KDialog biedt u dialoogvensters te tonen uit shell-scripts. De syntaxis is zeer geïnspireerd op het commando "dialog" (die dialogen toont in tekstmodus).</p>
     <p xml:lang="nn">KDialog lèt deg visa dialogvindauge frå kommandolinjeskript. Syntaksen er sterkt inspirert av «dialog»-kommandoen (som viser tekstbaserte dialogvindauge).</p>
     <p xml:lang="pl">KDialog umożliwia wyświetlanie okien dialogowych ze skryptów powłoki. Składnia naśladuje polecenie "dialog" (które pokazuje tekstowe okna dialogowe).</p>
