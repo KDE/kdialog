@@ -20,7 +20,6 @@ target_sources(kdialog PRIVATE
 target_link_libraries(kdialog
     KF6::KIOWidgets
     KF6::TextWidgets
-    KF6::Notifications
     KF6::IconThemes
     KF6::GuiAddons
     KF6::WindowSystem

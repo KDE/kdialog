@@ -23,7 +23,7 @@ include(ECMDeprecationSettings)
 include(ECMSetupVersion)
 include(FeatureSummary)
 # Build dependencies
-find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS TextWidgets Notifications GuiAddons IconThemes WindowSystem KIO DBusAddons)
+find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS TextWidgets GuiAddons IconThemes WindowSystem KIO DBusAddons)
 find_package(Qt6 ${QT_MIN_VERSION} CONFIG REQUIRED COMPONENTS DBus)
 
 option(WITHOUT_X11 "Build without X11 integration (skips finding X11)" OFF)
