@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: kdialog\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2024-05-12 16:16+0300\n"
+"PO-Revision-Date: 2026-12-19 08:14+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -421,12 +421,12 @@ msgstr "Синтаксис: --menu текст метка элемент [мет�
 #, kde-format
 msgid "Syntax: --checklist text tag item on/off [tag item on/off] ..."
 msgstr ""
-"Cинтакис: --checklist текст метка элемент on/off [метка элемент on/off]..."
+"Синтаксис: --checklist текст метка элемент on/off [метка элемент on/off]..."
 
 #: kdialog.cpp:722
 #, kde-format
 msgid "Syntax: --radiolist text tag item on/off [tag item on/off] ..."
-msgstr "Cинтакис: --radiolist метка элемент on/off [метка элемент on/off]..."
+msgstr "Синтаксис: --radiolist метка элемент on/off [метка элемент on/off]..."
 
 #: kdialog.cpp:753
 #, kde-format
