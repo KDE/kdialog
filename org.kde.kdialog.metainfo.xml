@@ -51,6 +51,7 @@
   <name xml:lang="sv">Kdialog</name>
   <name xml:lang="tr">KDialog</name>
   <name xml:lang="uk">KDialog</name>
+  <name xml:lang="uz">KDialog</name>
   <name xml:lang="vi">KDialog</name>
   <name xml:lang="zh-CN">KDialog</name>
   <name xml:lang="zh-TW">KDialog</name>
@@ -103,6 +104,7 @@
   <summary xml:lang="tr">Kabuk betiklerinden iletişim kutuları görüntüler</summary>
   <summary xml:lang="ug">shell قوليازمىدا سۆزلەشكۈ كۆرسەت</summary>
   <summary xml:lang="uk">Відкриття діалогових вікон з скриптів командної оболонки</summary>
+  <summary xml:lang="uz">Qobiq skriptlaridan muloqot oynalarini körsatiş</summary>
   <summary xml:lang="vi">Hiển thị các hộp thoại từ các kịch bản hệ vỏ</summary>
   <summary xml:lang="zh-CN">通过 Shell 脚本显示对话框</summary>
   <summary xml:lang="zh-TW">在 Shell 指令稿顯示對話框</summary>
@@ -153,6 +155,7 @@
     <p xml:lang="sv">Kdialog låter dig visa dialogrutor från skalskript. Syntaxen är i stor utsträckning inspirerad av kommandot "dialog" (som visar dialogrutor i textläge).</p>
     <p xml:lang="tr">KDialog, kabuk betiklerinden iletişim kutuları görüntülemenize izin verir. Söz dizimi, büyük ölçüde “dialog” komutundan (metin kipi iletişim kutuları gösterir) esinlenmiştir.</p>
     <p xml:lang="uk">За допомогою KDialog можна відкривати діалогові вікна зі скриптів командної оболонки. Синтаксис команд є дуже схожим на синтаксис команд програми «dialog» (яка показу діалогові вікна у текстовому режимі).</p>
+    <p xml:lang="uz">KDialog qobiq skriptlaridan muloqot oynalarini körsatiş imkonini beradi. Sintaksisi asosan "dialog" buyruğidan (matn rejimida muloqot oynalarini körsatuvçi) ilhomlangan.</p>
     <p xml:lang="zh-CN">KDialog 用于通过 Shell 脚本显示对话框。KDialog 的语法在很大程度上参考了 dialog 命令 (此命令用于显示文本模式的对话信息)。</p>
     <p xml:lang="zh-TW">kDialog 讓您能使用 Shell 指令稿顯示對話框。語法不少啟發自「dialog」（顯示文字模式的對話框）指令。</p>
   </description>
