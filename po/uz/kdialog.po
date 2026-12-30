@@ -285,7 +285,7 @@ msgstr "Rang tanlaş uçun rang muloqot oynasi"
 #: kdialog.cpp:307
 #, kde-format
 msgid "Allow --getcolor to specify output format"
-msgstr "--getcolorʼga çiqiş formatini belgilaşga ruxsat beriş"
+msgstr "--getcolorga çiqiş formatini belgilaşga ruxsat beriş"
 
 #: kdialog.cpp:309 kdialog_progress_helper.cpp:41
 #, kde-format
